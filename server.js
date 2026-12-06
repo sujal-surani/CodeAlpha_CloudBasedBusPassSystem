@@ -13,7 +13,7 @@ app.use(express.static('public'));
 
 const PORT = process.env.PORT;
 const TABLE_NAME = process.env.DYNAMODB_TABLE;
-const USE_LOCAL_DB = process.env.USE_LOCAL_DB;
+const USE_LOCAL_DB = process.env.USE_LOCAL_DB === 'true';
 
 // AWS DynamoDB Client (Uses EC2 IAM Role automatically on AWS)
 const ddbClient = new DynamoDBClient({ region: process.env.AWS_REGION || 'ap-south-1' });
