@@ -153,5 +153,4 @@ terraform destroy -auto-approve
 
 ## 👨‍💻 Author
 **Sujal Surani**  
-Cloud Computing Intern — **CodeAlpha**  
 GitHub: [@sujal-surani](https://github.com/sujal-surani)
